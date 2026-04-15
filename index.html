@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>AI Doubt Solver</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="chat-container">
+
+    <div class="chat-header">
+        🤖 AI Doubt Solver
+        <button class="menu-btn" onclick="toggleMenu()">☰</button>
+    </div>
+
+    <!-- MENU -->
+    <div class="menu" id="menuBox">
+        <h3>💡 I can help with:</h3>
+        <ul>
+            <li onclick="ask('What is array?')">📊 Arrays</li>
+            <li onclick="ask('What is binary search?')">🔍 Searching</li>
+            <li onclick="ask('What is stack?')">📚 Stack</li>
+            <li onclick="ask('What is queue?')">📚 Queue</li>
+
+            <!-- LOOPS -->
+            <li onclick="toggleSubMenu('loopMenu')">🔁 Loops ▶</li>
+            <ul id="loopMenu" class="submenu">
+                <li onclick="ask('Explain for loop')">➡️ For Loop</li>
+                <li onclick="ask('Explain while loop')">➡️ While Loop</li>
+                <li onclick="ask('Explain do while loop')">➡️ Do While</li>
+            </ul>
+
+            <!-- PROGRAMMING -->
+            <li onclick="toggleSubMenu('progMenu')">💻 Programming ▶</li>
+            <ul id="progMenu" class="submenu">
+                <li onclick="ask('Explain C language')">➡️ C</li>
+                <li onclick="ask('Explain Java')">➡️ Java</li>
+                <li onclick="ask('Explain JavaScript')">➡️ JavaScript</li>
+            </ul>
+
+            <li onclick="ask('What is time complexity?')">⏱ Time Complexity</li>
+            <li onclick="ask('What is SQL?')">🗄 Database</li>
+        </ul>
+    </div>
+
+    <!-- CHAT -->
+    <div class="chat-box" id="chatBox"></div>
+
+    <!-- INPUT -->
+    <div class="chat-input">
+        <input type="text" id="input" placeholder="Ask something...">
+        <button onclick="sendMessage()">Send</button>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
